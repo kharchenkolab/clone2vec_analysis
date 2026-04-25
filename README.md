@@ -29,68 +29,63 @@ The analyses use the following published datasets:
 
 All analysis notebooks are linked below via [nbviewer](https://nbviewer.org/), which renders large notebooks more reliably than GitHub's built-in preview.
 
-<details>
-<summary><b>nbviewer links</b></summary>
-
 <pre>
 .
 ├── 00_Benchmarks/
 │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/00_Benchmarks/00_Properties.ipynb">00_Properties</a>
 │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/00_Benchmarks/01_Subsampling.ipynb">01_Subsampling</a>
 ├── 01_Exploratory_analysis/
-│   ├── 01_Andersson/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Andersson/00_Preparation.ipynb">00_Preparation</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Andersson/01_Neurons_analysis.ipynb">01_Neurons_analysis</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Andersson/02_Spatial_validation.ipynb">02_Spatial_validation</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Andersson/03_Spatial_autocorrelation.ipynb">03_Spatial_autocorrelation</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Andersson/04_Additional_example.ipynb">04_Additional_example</a>
-│   └── 02_Ireland/
-│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/02_Ireland/00_Clonal_embedding.ipynb">00_Clonal_embedding</a>
+│   ├── 00_Haan/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/00_Haan/00_Preparation.ipynb">00_Preparation</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/00_Haan/01_Neurons_analysis.ipynb">01_Neurons_analysis</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/00_Haan/02_Spatial_validation.ipynb">02_Spatial_validation</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/00_Haan/03_Spatial_autocorrelation.ipynb">03_Spatial_autocorrelation</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/00_Haan/04_Additional_example.ipynb">04_Additional_example</a>
+│   └── 01_Ireland/
+│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/01_Exploratory_analysis/01_Ireland/00_Clonal_embedding.ipynb">00_Clonal_embedding</a>
 ├── 02_Gene_expression_analysis/
-│   └── 01_Weinreb/
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/01_Weinreb/00_d6_prediction.ipynb">00_d6_prediction</a>
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/01_Weinreb/01_Neu.ipynb">01_Neu</a>
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/01_Weinreb/02_Monocytes.ipynb">02_Monocytes</a>
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/01_Weinreb/03_Illustration.ipynb">03_Illustration</a>
-│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/01_Weinreb/04_ClonoClusters.ipynb">04_ClonoClusters</a>
+│   └── 00_Weinreb/
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/00_Weinreb/00_d6_prediction.ipynb">00_d6_prediction</a>
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/00_Weinreb/01_Neu.ipynb">01_Neu</a>
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/00_Weinreb/02_Monocytes.ipynb">02_Monocytes</a>
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/00_Weinreb/03_Illustration.ipynb">03_Illustration</a>
+│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/02_Gene_expression_analysis/00_Weinreb/04_ClonoClusters.ipynb">04_ClonoClusters</a>
 ├── 03_Immune_datasets/
-│   ├── 01_Human_PBMC/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Human_PBMC/00_Data_preparation.ipynb">00_Data_preparation</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Human_PBMC/01_PBMC_embedding.ipynb">01_PBMC_embedding</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Human_PBMC/02_Tonsils_embedding.ipynb">02_Tonsils_embedding</a>
-│   └── 02_Colon_Luoma/
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/02_Colon_Luoma/00_Embedding_preparation.ipynb">00_Embedding_preparation</a>
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/02_Colon_Luoma/01_Clonal_embedding.ipynb">01_Clonal_embedding</a>
-│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/02_Colon_Luoma/02_Integration.ipynb">02_Integration</a>
+│   ├── 00_Sureshchandra/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/00_Sureshchandra/00_Data_preparation.ipynb">00_Data_preparation</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/00_Sureshchandra/01_PBMC_embedding.ipynb">01_PBMC_embedding</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/00_Sureshchandra/02_Tonsils_embedding.ipynb">02_Tonsils_embedding</a>
+│   └── 01_Luoma/
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Luoma/00_Embedding_preparation.ipynb">00_Embedding_preparation</a>
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Luoma/01_Clonal_embedding.ipynb">01_Clonal_embedding</a>
+│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/03_Immune_datasets/01_Luoma/02_Integration.ipynb">02_Integration</a>
 ├── 04_Cancer_datasets/
-│   ├── 01_NSCLC_Liu/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Liu/00_Data_preparation.ipynb">00_Data_preparation</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Liu/01_Embedding_construction.ipynb">01_Embedding_construction</a>
-│   ├── 02_NSCLC_Caushi/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_NSCLC_Caushi/00_Preparation.ipynb">00_Preparation</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_NSCLC_Caushi/01_Gex_embeddings.ipynb">01_Gex_embeddings</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_NSCLC_Caushi/02_clone2vec.ipynb">02_clone2vec</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_NSCLC_Caushi/03_CD8_plots.ipynb">03_CD8_plots</a>
-│   ├── 03_HNSCC_McCord/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_HNSCC_McCord/00_Data_preprocessing.ipynb">00_Data_preprocessing</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_HNSCC_McCord/01_Embedding_construction.ipynb">01_Embedding_construction</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_HNSCC_McCord/02_Clonal_embedding.ipynb">02_Clonal_embedding</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_HNSCC_McCord/03_Spatial_analysis.ipynb">03_Spatial_analysis</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_HNSCC_McCord/04_PBMC_TCR_analysis.ipynb">04_PBMC_TCR_analysis</a>
-│   ├── 04_CRC_Chen/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/04_CRC_Chen/00_Embedding_preparation.ipynb">00_Embedding_preparation</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/04_CRC_Chen/01_Clonal_embedding.ipynb">01_Clonal_embedding</a>
-│   ├── 05_GBM_Wang/
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/05_GBM_Wang/00_Data_loading.ipynb">00_Data_loading</a>
-│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/05_GBM_Wang/01_Cohort_1.ipynb">01_Cohort_1</a>
-│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/05_GBM_Wang/02_Cohort_2.ipynb">02_Cohort_2</a>
-│   └── 06_Integration/
-│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/06_Integration/01_Clonal_embeddings_integration.ipynb">01_Clonal_embeddings_integration</a>
-│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/06_Integration/02_Seurat.ipynb">02_Seurat</a>
+│   ├── 00_NSCLC_Liu/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/00_NSCLC_Liu/00_Data_preparation.ipynb">00_Data_preparation</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/00_NSCLC_Liu/01_Embedding_construction.ipynb">01_Embedding_construction</a>
+│   ├── 01_NSCLC_Caushi/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Caushi/00_Preparation.ipynb">00_Preparation</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Caushi/01_Gex_embeddings.ipynb">01_Gex_embeddings</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Caushi/02_clone2vec.ipynb">02_clone2vec</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/01_NSCLC_Caushi/03_CD8_plots.ipynb">03_CD8_plots</a>
+│   ├── 02_HNSCC_McCord/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_HNSCC_McCord/00_Data_preprocessing.ipynb">00_Data_preprocessing</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_HNSCC_McCord/01_Embedding_construction.ipynb">01_Embedding_construction</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_HNSCC_McCord/02_Clonal_embedding.ipynb">02_Clonal_embedding</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_HNSCC_McCord/03_Spatial_analysis.ipynb">03_Spatial_analysis</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/02_HNSCC_McCord/04_PBMC_TCR_analysis.ipynb">04_PBMC_TCR_analysis</a>
+│   ├── 03_CRC_Chen/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_CRC_Chen/00_Embedding_preparation.ipynb">00_Embedding_preparation</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/03_CRC_Chen/01_Clonal_embedding.ipynb">01_Clonal_embedding</a>
+│   ├── 04_GBM_Wang/
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/04_GBM_Wang/00_Data_loading.ipynb">00_Data_loading</a>
+│   │   ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/04_GBM_Wang/01_Cohort_1.ipynb">01_Cohort_1</a>
+│   │   └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/04_GBM_Wang/02_Cohort_2.ipynb">02_Cohort_2</a>
+│   └── 05_Integration/
+│       ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/05_Integration/00_Clonal_embeddings_integration.ipynb">00_Clonal_embeddings_integration</a>
+│       └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/04_Cancer_datasets/05_Integration/01_Seurat.ipynb">01_Seurat</a>
 └── 05_Additional_analysis/
     ├── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/05_Additional_analysis/00_Clone_size_distribution.ipynb">00_Clone_size_distribution</a>
     └── <a href="https://nbviewer.org/github/kharchenkolab/clone2vec_analysis/blob/main/05_Additional_analysis/01_Illustrations.ipynb">01_Illustrations</a>
 </pre>
-
-</details>
 
