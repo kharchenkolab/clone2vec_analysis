@@ -1,0 +1,51 @@
+# ============================================================
+# Default-deny: ignore everything, then whitelist what we want.
+# ============================================================
+*
+
+# Allow git to descend into subdirectories
+!*/
+
+# Whitelist allowed files (at any depth)
+!*.ipynb
+!.gitignore
+!README.md
+!LICENSE
+
+# ============================================================
+# Hard exclusions (override the whitelist above)
+# ============================================================
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter temp / checkpoint artifacts
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+.jupyter/
+
+# Python caches (defensive — should already be denied by '*')
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual envs (defensive)
+.venv/
+venv/
+env/
+
+# IDE configs (defensive)
+.vscode/
+.idea/
+
+# Project-level exclusions: 'data' and 'figures' at ANY depth
+data/
+figures/
+
+# Any file OR directory starting with 'local_' or 'side_' at ANY depth.
+# No trailing slash → matches both files (e.g. local_notes.ipynb) and dirs.
+local_*
+side_*
