@@ -30,7 +30,7 @@ The analyses use the following published datasets:
 All analysis notebooks are linked below via [nbviewer](https://nbviewer.org/), which renders large notebooks more reliably than GitHub's built-in preview.
 
 <details>
-<summary><b>nbviewer links</b> &nbsp;<sub>— click to expand. Links open in nbviewer (more reliable than GitHub's preview).</sub></summary>
+<summary><b>nbviewer links</b></summary>
 
 <pre>
 .
