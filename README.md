@@ -3,7 +3,8 @@
 Reproducibility repository for the manuscript:
 
 > **Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data**  
-> Sergey Isaev, Alek G Erickson, Igor Adameyko*, Peter V Kharchenko*
+> Sergey Isaev, Alek G Erickson, Igor Adameyko\*, Peter V Kharchenko\*  
+> *bioRxiv* 2026.04.30.720820; doi: [10.64898/2026.04.30.720820](https://doi.org/10.64898/2026.04.30.720820)  
 
 This repository contains only notebooks used to generate the figures and results in the paper. The clone2vec algorithm
 itself lives in a separate repository: https://github.com/kharchenkolab/clone2vec
